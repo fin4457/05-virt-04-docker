@@ -19,5 +19,7 @@ https://github.com/fin4457/shvirtd-example-python
 ![alt text](https://github.com/fin4457/05-virt-04-docker/blob/main/images/task4_2.png)
 
 ## Задача 6
-Скачайте docker образ ```hashicorp/terraform:latest``` и скопируйте бинарный файл ```/bin/terraform``` на свою локальную машину, используя dive и docker save.
-Предоставьте скриншоты  действий .
+
+![alt text](https://github.com/fin4457/05-virt-04-docker/blob/main/images/task6.png)
+![alt text](https://github.com/fin4457/05-virt-04-docker/blob/main/images/task6_1.png)
+![alt text](https://github.com/fin4457/05-virt-04-docker/blob/main/images/task6_2.png)
