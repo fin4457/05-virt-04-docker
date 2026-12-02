@@ -9,7 +9,6 @@
 
 ![alt text](https://github.com/fin4457/05-virt-04-docker/blob/main/images/task3.png)
 ![alt text](https://github.com/fin4457/05-virt-04-docker/blob/main/images/task3_1.png)
-![alt text](https://github.com/fin4457/05-virt-04-docker/blob/main/images/task3_2.png)
 ---
 
 ## Задача 4
